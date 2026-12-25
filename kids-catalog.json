@@ -12,18 +12,16 @@
       },
       "rows": [
         {
-          "src": "wako-api",
-          "id": "kids-pack",
-          "path": "/discovery/packs/kids"
-        },
-        {
           "id": "age-picks",
           "src": "tmdb-discover",
           "mediaType": "movie",
           "params": {
             "withGenres": "10751",
             "certification": "{maxCert}",
-            "sortBy": "popularity.desc"
+            "sortBy": "popularity.desc",
+            "raw": {
+              "certification.gte": "G"
+            }
           },
           "title": {
             "en": "Family Favorites"
@@ -64,11 +62,6 @@
     "movies": {
       "rows": [
         {
-          "src": "wako-api",
-          "id": "kids-pack",
-          "path": "/discovery/packs/kids"
-        },
-        {
           "id": "kids-movies",
           "src": "trakt",
           "user": "canconfirm",
@@ -96,7 +89,10 @@
           "params": {
             "withGenres": "16,10751",
             "certification": "{maxCert}",
-            "sortBy": "popularity.desc"
+            "sortBy": "popularity.desc",
+            "raw": {
+              "certification.gte": "G"
+            }
           },
           "title": {
             "en": "Animated Family Movies"
@@ -111,7 +107,10 @@
             "certification": "{maxCert}",
             "sortBy": "popularity.desc",
             "recentDays": 540,
-            "voteCountGte": 50
+            "voteCountGte": 50,
+            "raw": {
+              "certification.gte": "G"
+            }
           },
           "title": {
             "en": "New Family Movies"
@@ -121,23 +120,6 @@
     },
     "shows": {
       "rows": [
-        {
-          "src": "wako-api",
-          "id": "kids-pack",
-          "path": "/discovery/packs/kids"
-        },
-        {
-          "id": "kids-tv",
-          "src": "tmdb-discover",
-          "mediaType": "show",
-          "params": {
-            "withGenres": "10762",
-            "sortBy": "popularity.desc"
-          },
-          "title": {
-            "en": "Popular Kids TV"
-          }
-        },
         {
           "id": "trending-kids-shows",
           "src": "trakt",
