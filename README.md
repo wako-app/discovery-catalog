@@ -63,3 +63,8 @@ breaks old app versions.
 - Keep it around **10 rows per tab maximum**.
 - `id` is the row's stable identity (clients key UI and visibility prefs on
   it) — never reuse an id for different content.
+
+## series-links.json
+
+Sequels and spin-offs of TV shows: `{ "version": 1, "links": { "<TMDB id>": [<TMDB ids>] } }`.
+Built from Wikidata (CC0) with `TMDB_API_KEY=… node tools/series-links.mjs`; run it again from time to time.
